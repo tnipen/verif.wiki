@@ -16,6 +16,7 @@
   - [[Plotting options]]
   - [[Labels]]
   - [[Maps|More about maps]]
+  - [[Output options]]
 * Data manipulation options
   - [[Filtering|Subsetting data]]
   - [[Anomaly scores]]
