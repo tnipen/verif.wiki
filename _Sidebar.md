@@ -12,6 +12,7 @@
   - [[Distribution differences]]
 * Visualization options
   - [[Plotting options]]
+  - [[Labels]]
   - [[Maps|More about maps]]
 * Data manipulation options
   - [[Filtering|Subsetting data]]
