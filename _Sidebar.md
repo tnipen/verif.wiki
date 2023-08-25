@@ -1,12 +1,10 @@
 * [[Introduction to Verif|https://github.com/WFRT/verif/wiki]]
 * [[Installation]]
 * [[Basic usage]]
-* Deterministic verification
-  - [[Basic metrics]]
+* Verification
+  - [[Deterministic metrics]]
   - [[Threshold-based metrics]]
-* Probabilistic verification
   - [[Probabilistic verification]]
-* Other diagrams
   - [[Special diagrams]]
   - [[Timeseries diagram]]
   - [[Rank plots]]
