@@ -1,5 +1,4 @@
-* Intro to verif
-  - [[Introduction|https://github.com/WFRT/verif/wiki]]
+* [Introduction to Verif|https://github.com/WFRT/verif/wiki]]
   - [[Installation]]
   - [[Basic usage]]
 * Deterministic verification
