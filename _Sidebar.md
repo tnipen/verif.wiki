@@ -17,7 +17,7 @@
   - [[Plotting options]]
   - [[More about maps]]
 * Data processing options
-  - [[Subsetting data]]
+  - [[Filtering|Subsetting data]]
   - [[Anomaly scores]]
   - [[Aggregating in time]]
   - [[Arranging my own data]]
