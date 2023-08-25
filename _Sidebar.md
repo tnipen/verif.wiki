@@ -1,8 +1,7 @@
 * [[Introduction to Verif|https://github.com/WFRT/verif/wiki]]
 * [[Installation]]
 * [[Basic usage]]
-
-Deterministic verification
+* Deterministic verification
   - [[Basic metrics]]
   - [[Threshold-based metrics]]
 * Probabilistic verification
