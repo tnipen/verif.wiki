@@ -13,7 +13,7 @@
 * Visualization options
   - [[Plotting options]]
   - [[More about maps]]
-* Data processing options
+* Data manipulation options
   - [[Filtering|Subsetting data]]
   - [[Anomaly scores]]
   - [[Aggregating in time]]
