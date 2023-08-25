@@ -1,6 +1,6 @@
 * [[Introduction to Verif|https://github.com/WFRT/verif/wiki]]
-  - [[Installation]]
-  - [[Basic usage]]
+* [[Installation]]
+* [[Basic usage]]
 * Deterministic verification
   - [[Basic metrics]]
   - [[Threshold-based metrics]]
