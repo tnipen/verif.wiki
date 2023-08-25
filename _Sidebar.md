@@ -19,11 +19,11 @@
   - [[Filtering|Subsetting data]]
   - [[Anomaly scores]]
   - [[Aggregating in time]]
-  - [[Arranging my own data]]
   - [[Fair comparisons]]
-  - [[List of metrics]]
+* [[Arranging my own data]]
 * Other
   - [[Useful scripts]]
+  - [[List of metrics]]
   - [[Using Verif as a module]]
   - [[Tab completion]]
   - [[Developer notes]]
