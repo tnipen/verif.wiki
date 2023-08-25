@@ -7,14 +7,14 @@
   - [[Threshold-based metrics]]
 * Probabilistic verification
   - [[Probabilistic verification]]
-  - [[Timeseries diagram]]
-  - [[Special diagrams]]
-  - [[Plotting options]]
 * Other diagrams
+  - [[Special diagrams]]
+  - [[Timeseries diagram]]
   - [[Rank plots]]
   - [[Impact plots]]
   - [[Distribution differences]]
 * Visualization options
+  - [[Plotting options]]
   - [[More about maps]]
 * Data processing options
   - [[Subsetting data]]
