@@ -12,7 +12,7 @@
   - [[Distribution differences]]
 * Visualization options
   - [[Plotting options]]
-  - [[More about maps]]
+  - [[Maps|More about maps]]
 * Data manipulation options
   - [[Filtering|Subsetting data]]
   - [[Anomaly scores]]
