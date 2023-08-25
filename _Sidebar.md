@@ -1,20 +1,25 @@
-* Tutorial
+* Intro to verif
   - [[Introduction|https://github.com/WFRT/verif/wiki]]
   - [[Installation]]
   - [[Basic usage]]
+* Deterministic verification
   - [[Deterministic metrics]]
   - [[Threshold-based metrics]]
+* Probabilistic verification
   - [[Probabilistic verification]]
   - [[Timeseries diagram]]
   - [[Special diagrams]]
   - [[Plotting options]]
-  - [[Subsetting data]]
-  - [[More about maps]]
+* Other diagrams
   - [[Rank plots]]
   - [[Impact plots]]
+  - [[Distribution differences]]
+* Visualization options
+  - [[More about maps]]
+* Data processing options
+  - [[Subsetting data]]
   - [[Anomaly scores]]
   - [[Aggregating in time]]
-  - [[Distribution differences]]
   - [[Arranging my own data]]
   - [[Fair comparisons]]
   - [[List of metrics]]
