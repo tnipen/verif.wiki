@@ -11,6 +11,8 @@
   - [[Impact plots]]
   - [[Distribution differences]]
 * Visualization options
+  - [[Axes]]
+  - [[Lines and markers]]
   - [[Plotting options]]
   - [[Labels]]
   - [[Maps|More about maps]]
