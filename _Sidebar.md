@@ -3,7 +3,7 @@
   - [[Installation]]
   - [[Basic usage]]
 * Deterministic verification
-  - [[Deterministic metrics]]
+  - [[Basic metrics]]
   - [[Threshold-based metrics]]
 * Probabilistic verification
   - [[Probabilistic verification]]
